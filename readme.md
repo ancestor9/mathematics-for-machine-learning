@@ -31,6 +31,8 @@
 
 [same-stats-different-graphs](https://www.research.autodesk.com/publications/same-stats-different-graphs/)
 
+[Watch ideas come alive in 3D](https://graphium3d.com/)
+
 [bayes](https://www.bayesserver.com/examples/networks/simpsons-paradox)
 
 [Essential_Math_for_Data_Science_book](https://github.com/thomasnield/oreilly_essential_math_for_data_science_book/tree/main)
