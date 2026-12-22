@@ -24,14 +24,13 @@
 ##### 머신러닝 참고 사이트
 - [Master AI Concepts with Interactive Learning!](https://www.101ai.net/overview/basics)
 - [Visual explanations of core machine learning concepts](https://mlu-explain.github.io/)
+- [Watch ideas come alive in 3D, 자료구조 --> ML](https://graphium3d.com/)
 - [친절한 데이터 사이언티스트 되기 강좌](https://recipesds.tistory.com/)
 
 
 [mathsisfun](https://www.mathsisfun.com/)
 
 [same-stats-different-graphs](https://www.research.autodesk.com/publications/same-stats-different-graphs/)
-
-[Watch ideas come alive in 3D](https://graphium3d.com/)
 
 [bayes](https://www.bayesserver.com/examples/networks/simpsons-paradox)
 
