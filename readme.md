@@ -52,3 +52,5 @@
 [Deep Learning Bible - 1. from Scratch](https://wikidocs.net/book/8808)
 
 [geogebra](https://www.geogebra.org/)
+
+[AI원리 강의](https://www.youtube.com/@AI%EC%9B%90%EB%A6%AC%EA%B0%95%EC%9D%98)
